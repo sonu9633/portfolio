@@ -9,153 +9,207 @@
 <meta property="og:description" content="₹1.6 Cr+ ad spend managed · 15+ brands · 3.16x best campaign ROAS · 4+ years in performance marketing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sonu9633.github.io/portfolio/">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #fafaf7;
-    --surface: #ffffff;
-    --ink: #14161a;
-    --muted: #5b6270;
-    --line: #e6e4dd;
-    --accent: #0f6b4f;
-    --accent-soft: #e5f2ec;
-    --radius: 14px;
-    --max: 1080px;
+    --ivory: #f5f1ea;
+    --paper: #fbf9f5;
+    --ink: #121212;
+    --ink-2: #2a2a2a;
+    --muted: #6b665e;
+    --line: #e3ddd2;
+    --dark: #111110;
+    --dark-2: #1b1a18;
+    --dark-line: #2c2a27;
+    --accent: #d4622a;
+    --accent-2: #f0a46b;
+    --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --max: 1160px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body {
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    background: var(--bg);
-    color: var(--ink);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
+  body { font-family: var(--sans); background: var(--ivory); color: var(--ink); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  img { display: block; max-width: 100%; }
   a { color: inherit; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-  section { padding: 72px 0; border-top: 1px solid var(--line); }
-  .eyebrow {
-    font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 12px;
-  }
-  h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 700; letter-spacing: -.02em; margin-bottom: 32px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+  section { padding: 112px 0; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+  h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -.01em; margin-top: 16px; }
+  h2 em { color: var(--accent); }
+  .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 56px; flex-wrap: wrap; }
+  .section-head p { max-width: 40ch; color: var(--muted); }
+  .dark { background: var(--dark); color: #f3efe8; }
+  .dark .section-head p { color: #a39d93; }
 
   /* Nav */
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: rgba(250,250,247,.88); backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-  nav .brand { font-weight: 700; text-decoration: none; letter-spacing: -.01em; }
-  nav ul { display: flex; gap: 24px; list-style: none; }
-  nav ul a { text-decoration: none; font-size: 14px; color: var(--muted); font-weight: 500; }
+  nav { position: sticky; top: 0; z-index: 20; background: rgba(245,241,234,.82); backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid rgba(0,0,0,.06); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .mark { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; }
+  .mark span.badge { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--ivory); display: grid; place-items: center; font-family: var(--serif); font-size: 17px; }
+  nav ul { display: flex; gap: 30px; list-style: none; }
+  nav ul a { text-decoration: none; font-size: 14px; color: var(--muted); font-weight: 500; transition: color .2s; }
   nav ul a:hover { color: var(--ink); }
+  .nav-cta { text-decoration: none; font-size: 14px; font-weight: 600; padding: 10px 18px; border-radius: 999px; background: var(--ink); color: var(--ivory); }
+
+  /* Buttons */
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 26px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .2s ease, background .2s ease; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn.accent { background: var(--accent); color: #fff; }
+  .btn.accent:hover { background: #bf5422; }
+  .btn.line { border: 1px solid var(--ink); color: var(--ink); }
+  .btn.light { background: #f3efe8; color: var(--ink); }
+  .btn.line-light { border: 1px solid #4a4741; color: #f3efe8; }
+  .arrow { font-size: 18px; line-height: 1; }
 
   /* Hero */
-  .hero { padding: 96px 0 72px; border-top: none; }
-  .hero h1 {
-    font-size: clamp(38px, 6.4vw, 68px); font-weight: 800; letter-spacing: -.035em; line-height: 1.04;
-    max-width: 14ch;
-  }
-  .hero p.lede { font-size: clamp(17px, 2vw, 20px); color: var(--muted); max-width: 58ch; margin-top: 24px; }
-  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-  .btn {
-    display: inline-block; padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 15px;
-    text-decoration: none; border: 1px solid var(--ink); transition: transform .15s ease;
-  }
-  .btn:hover { transform: translateY(-1px); }
-  .btn.primary { background: var(--ink); color: #fff; }
-  .btn.ghost { background: transparent; color: var(--ink); }
+  .hero { padding: 72px 0 96px; overflow: hidden; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+  .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(54px, 8.2vw, 104px); line-height: .95; letter-spacing: -.02em; margin-top: 22px; }
+  .hero h1 em { color: var(--accent); }
+  .hero .role { font-size: clamp(17px, 1.8vw, 20px); color: var(--ink-2); margin-top: 26px; max-width: 46ch; }
+  .hero .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 36px; }
+  .platforms { margin-top: 48px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .platforms small { font-size: 12px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .platforms .icons { display: flex; gap: 10px; }
+  .platforms .icons span { width: 44px; height: 44px; border-radius: 12px; background: var(--paper); border: 1px solid var(--line); display: grid; place-items: center; }
+  .platforms .icons img { width: 22px; height: 22px; }
+
+  .portrait { position: relative; justify-self: center; width: min(420px, 100%); aspect-ratio: 4 / 5; }
+  .portrait .disc { position: absolute; inset: 12% -6% -4% 6%; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--accent-2), var(--accent) 70%); }
+  .portrait .frame { position: absolute; inset: 0 8% 6% 0; border-radius: 220px 220px 28px 28px; background: linear-gradient(160deg, #22201d, #0d0d0c); overflow: hidden; box-shadow: 0 40px 80px -30px rgba(40,20,5,.45); display: grid; place-items: center; }
+  /* To use a headshot: add assets/photo.jpg and replace .monogram with <img src="assets/photo.jpg" alt="Shashank Kesarwani" class="photo"> */
+  .portrait .photo { width: 100%; height: 100%; object-fit: cover; }
+  .monogram { text-align: center; color: #f3efe8; }
+  .monogram .initials { font-family: var(--serif); font-size: clamp(110px, 13vw, 160px); line-height: 1; letter-spacing: -.04em; }
+  .monogram .initials em { color: var(--accent-2); }
+  .monogram .city { margin-top: 10px; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: #8d877d; }
+  .chip { position: absolute; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 14px 18px; box-shadow: 0 18px 40px -18px rgba(0,0,0,.25); }
+  .chip b { display: block; font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1; }
+  .chip small { font-size: 12px; color: var(--muted); font-weight: 500; }
+  .chip.c1 { left: -8%; top: 16%; }
+  .chip.c2 { right: -6%; bottom: 14%; }
+  .chip.c2 b { color: var(--accent); }
 
   /* Stats */
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .stat {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 28px 24px;
-  }
-  .stat .num {
-    font-size: clamp(30px, 3.6vw, 46px); font-weight: 800; letter-spacing: -.03em; line-height: 1;
-    color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap;
-  }
-  .stat .label { margin-top: 10px; font-size: 15px; color: var(--muted); font-weight: 500; }
+  .stats-band { padding: 0; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--dark-line); border-bottom: 1px solid var(--dark-line); }
+  .stat { padding: 56px 32px; border-right: 1px solid var(--dark-line); }
+  .stat:last-child { border-right: none; }
+  .stat .num { font-family: var(--serif); font-size: clamp(48px, 5.6vw, 76px); line-height: 1; letter-spacing: -.02em; white-space: nowrap; }
+  .stat .num em { color: var(--accent-2); font-style: normal; }
+  .stat .label { margin-top: 14px; font-size: 14px; color: #a39d93; letter-spacing: .02em; }
 
   /* Case studies */
-  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .case {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 26px; display: flex; flex-direction: column;
-  }
-  .case .tag {
-    align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--accent);
-    background: var(--accent-soft); padding: 4px 10px; border-radius: 999px;
-  }
-  .case h3 { font-size: 19px; font-weight: 700; letter-spacing: -.01em; margin: 14px 0 4px; }
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .case { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; transition: transform .25s ease, box-shadow .25s ease; }
+  .case:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -30px rgba(40,25,10,.25); }
+  .case-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .case-logo { height: 52px; display: flex; align-items: center; }
+  .case-logo img { max-height: 40px; width: auto; }
+  .wordmark { font-family: var(--serif); font-size: 26px; line-height: 1; letter-spacing: -.01em; }
+  .case-ch { display: flex; gap: 6px; }
+  .case-ch img { width: 26px; height: 26px; padding: 5px; border-radius: 8px; background: var(--ivory); border: 1px solid var(--line); }
+  .case h3 { font-size: 17px; font-weight: 600; margin-top: 18px; }
   .case .sub { font-size: 14px; color: var(--muted); }
-  .metrics { list-style: none; margin-top: 20px; border-top: 1px solid var(--line); }
-  .metrics li {
-    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
-    padding: 12px 0; border-bottom: 1px solid var(--line);
-  }
-  .metrics li:last-child { border-bottom: none; }
-  .metrics .v { font-size: 22px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-  .metrics .k { font-size: 13px; color: var(--muted); text-align: right; }
-  .case .note { margin-top: auto; padding-top: 14px; font-size: 13px; color: var(--muted); }
+  .hero-metric { margin-top: 24px; padding: 22px 0 18px; border-top: 1px solid var(--line); }
+  .hero-metric .v { font-family: var(--serif); font-size: 58px; line-height: 1; letter-spacing: -.02em; color: var(--accent); white-space: nowrap; }
+  .hero-metric .k { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+  .pair > div { padding: 16px 0 4px; }
+  .pair > div + div { padding-left: 18px; border-left: 1px solid var(--line); }
+  .pair .v { font-family: var(--serif); font-size: 30px; line-height: 1.05; white-space: nowrap; }
+  .pair .k { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .case .note { margin-top: auto; padding-top: 20px; font-size: 13px; color: var(--muted); }
+  .case .note:empty { display: none; }
 
   /* Brands */
-  .brands { display: flex; flex-wrap: wrap; gap: 10px; }
-  .brands span {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
-    padding: 10px 18px; font-size: 15px; font-weight: 500;
-  }
+  .logo-wall { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--dark-line); border-left: 1px solid var(--dark-line); }
+  .logo-tile { aspect-ratio: 16 / 10; border-right: 1px solid var(--dark-line); border-bottom: 1px solid var(--dark-line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 18px; text-align: center; transition: background .25s; }
+  .logo-tile:hover { background: var(--dark-2); }
+  .logo-tile .wm { font-family: var(--serif); font-size: clamp(20px, 2vw, 26px); line-height: 1.05; color: #f3efe8; }
+  .logo-tile .wm.caps { font-family: var(--sans); font-weight: 700; font-size: clamp(14px, 1.4vw, 17px); letter-spacing: .16em; text-transform: uppercase; }
+  .logo-tile .wm.light { font-family: var(--sans); font-weight: 300; font-size: clamp(18px, 1.8vw, 22px); letter-spacing: .04em; }
+  .logo-tile small { font-size: 11px; color: #7c776e; letter-spacing: .12em; text-transform: uppercase; }
+  .logo-tile .img-wrap { background: #f3efe8; border-radius: 10px; padding: 10px 14px; }
+  .logo-tile .img-wrap img { height: 30px; width: auto; }
+  .logo-tile.more { background: var(--accent); }
+  .logo-tile.more .wm { color: #fff; font-size: clamp(34px, 3.4vw, 44px); }
+  .logo-tile.more small { color: rgba(255,255,255,.8); }
 
   /* Experience */
-  .roles { display: grid; gap: 20px; }
-  .role {
-    display: grid; grid-template-columns: 240px 1fr; gap: 24px;
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
-  }
-  .role .when { font-size: 14px; color: var(--muted); font-weight: 500; }
-  .role h3 { font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
-  .role .title { font-size: 15px; color: var(--accent); font-weight: 600; margin: 2px 0 10px; }
-  .role p { color: var(--muted); }
+  .timeline { position: relative; display: grid; gap: 0; }
+  .job { display: grid; grid-template-columns: 220px 40px 1fr; gap: 0 24px; padding-bottom: 48px; }
+  .job:last-child { padding-bottom: 0; }
+  .job .when { font-size: 14px; color: var(--muted); font-weight: 500; padding-top: 4px; text-align: right; }
+  .job .rail { position: relative; display: flex; justify-content: center; }
+  .job .rail::before { content: ""; position: absolute; top: 8px; bottom: -48px; width: 1px; background: var(--line); }
+  .job:last-child .rail::before { display: none; }
+  .job .dot { position: relative; width: 16px; height: 16px; margin-top: 6px; border-radius: 50%; background: var(--ivory); border: 2px solid var(--accent); }
+  .job.current .dot { background: var(--accent); box-shadow: 0 0 0 6px rgba(212,98,42,.15); }
+  .job h3 { font-family: var(--serif); font-weight: 400; font-size: 36px; line-height: 1.05; }
+  .job .title { font-size: 14px; font-weight: 600; color: var(--accent); margin: 6px 0 14px; letter-spacing: .02em; }
+  .job p { color: var(--ink-2); max-width: 62ch; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .tags span { font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); color: var(--ink-2); }
 
   /* Skills */
-  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .skill {
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px;
-  }
-  .skill h3 { font-size: 17px; font-weight: 700; margin-bottom: 14px; }
-  .skill ul { list-style: none; display: grid; gap: 8px; }
-  .skill li { color: var(--muted); font-size: 15px; padding-left: 16px; position: relative; }
-  .skill li::before {
-    content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%;
-    background: var(--accent);
-  }
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .skill { background: var(--paper); border: 1px solid var(--line); border-radius: 24px; padding: 30px; }
+  .skill .num { font-family: var(--serif); font-size: 18px; color: var(--accent); }
+  .skill h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; margin: 4px 0 18px; }
+  .skill .logos { display: flex; gap: 8px; margin-bottom: 20px; }
+  .skill .logos span { width: 40px; height: 40px; border-radius: 12px; background: var(--ivory); border: 1px solid var(--line); display: grid; place-items: center; }
+  .skill .logos img { width: 20px; height: 20px; }
+  .skill ul { list-style: none; }
+  .skill li { padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-2); }
 
   /* Contact */
-  .contact { text-align: center; padding: 96px 0; }
-  .contact h2 { margin-bottom: 14px; }
-  .contact p { color: var(--muted); max-width: 52ch; margin: 0 auto; }
-  .contact .cta-row { justify-content: center; }
-  .contact .email { font-size: clamp(18px, 2.6vw, 24px); font-weight: 700; margin-top: 28px; display: inline-block; }
+  .contact { text-align: center; padding: 128px 0; }
+  .contact h2 { font-size: clamp(48px, 7.4vw, 96px); max-width: 14ch; margin: 18px auto 0; }
+  .contact h2 em { color: var(--accent-2); }
+  .contact .mail { display: inline-block; margin-top: 36px; font-size: clamp(18px, 2.4vw, 26px); text-decoration: none; border-bottom: 1px solid #4a4741; padding-bottom: 4px; }
+  .contact .mail:hover { border-color: var(--accent-2); }
+  .contact .cta-row { display: flex; gap: 12px; justify-content: center; margin-top: 40px; flex-wrap: wrap; }
+  footer { background: var(--dark); color: #7c776e; font-size: 13px; border-top: 1px solid var(--dark-line); }
+  footer .wrap { display: flex; justify-content: space-between; padding-top: 26px; padding-bottom: 26px; gap: 16px; flex-wrap: wrap; }
 
-  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--muted); text-align: center; }
+  /* Reveal */
+  .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 
   /* Responsive */
-  @media (max-width: 900px) {
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .portrait { width: min(360px, 86%); margin-top: 24px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: none; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--dark-line); }
     .cases, .skills { grid-template-columns: 1fr 1fr; }
-    .role { grid-template-columns: 1fr; gap: 6px; }
-  }
-  @media (max-width: 620px) {
-    section { padding: 56px 0; }
-    .hero { padding: 64px 0 56px; }
+    .logo-wall { grid-template-columns: repeat(3, 1fr); }
     nav ul { display: none; }
+  }
+  @media (max-width: 640px) {
+    section { padding: 80px 0; }
+    .wrap { padding: 0 20px; }
+    .hero { padding: 44px 0 72px; }
     .cases, .skills { grid-template-columns: 1fr; }
-    .stat { padding: 22px 18px; }
+    .logo-wall { grid-template-columns: repeat(2, 1fr); }
+    .stat { padding: 36px 18px; }
+    .chip { padding: 10px 14px; }
+    .chip b { font-size: 26px; }
+    .chip.c1 { left: -4%; }
+    .chip.c2 { right: -4%; }
+    .job { grid-template-columns: 24px 1fr; gap: 0 16px; }
+    .job .when { grid-column: 2; grid-row: 1; text-align: left; padding: 0 0 6px; }
+    .job .rail { grid-column: 1; grid-row: 1 / span 2; }
+    .job .body { grid-column: 2; }
+    .job h3 { font-size: 30px; }
   }
 </style>
 </head>
@@ -163,13 +217,14 @@
 
 <nav>
   <div class="wrap">
-    <a href="#top" class="brand">Shashank Kesarwani</a>
+    <a href="#top" class="mark"><span class="badge">S</span>Shashank Kesarwani</a>
     <ul>
-      <li><a href="#results">Results</a></li>
       <li><a href="#work">Case studies</a></li>
+      <li><a href="#brands">Brands</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#skills">Skills</a></li>
     </ul>
+    <a class="nav-cta" href="#contact">Get in touch</a>
   </div>
 </nav>
 
@@ -177,25 +232,49 @@
 
   <!-- Hero -->
   <header class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Performance Marketing Specialist · Mumbai, India</div>
-      <h1>Paid media that pays back.</h1>
-      <p class="lede">I'm Shashank Kesarwani. For 4+ years I've run Meta Ads and Google Ads for D2C, healthcare, fitness, F&amp;B and event brands, owning ROAS, cost per lead and cost per purchase. Currently at Brandmaker333.</p>
-      <div class="cta-row">
-        <a class="btn primary" href="#work">See case studies</a>
-        <a class="btn ghost" href="mailto:shashankkesarwani04@gmail.com">Email me</a>
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Performance Marketing Specialist</span>
+        <h1>Hi, I'm <em>Shashank</em> Kesarwani.</h1>
+        <p class="role">I run Meta Ads and Google Ads for D2C, healthcare, fitness, F&amp;B and event brands, and I answer for ROAS, cost per lead and cost per purchase. 4+ years in Mumbai, currently at Brandmaker333.</p>
+        <div class="cta-row">
+          <a class="btn accent" href="#work">View case studies <span class="arrow">→</span></a>
+          <a class="btn line" href="mailto:shashankkesarwani04@gmail.com">Email me</a>
+        </div>
+        <div class="platforms">
+          <small>Running ads on</small>
+          <div class="icons">
+            <span title="Meta Ads"><img src="assets/logos/meta.svg" alt="Meta"></span>
+            <span title="Google Ads"><img src="assets/logos/googleads.svg" alt="Google Ads"></span>
+            <span title="YouTube"><img src="assets/logos/youtube.svg" alt="YouTube"></span>
+            <span title="WhatsApp"><img src="assets/logos/whatsapp.svg" alt="WhatsApp"></span>
+            <span title="Google Analytics 4"><img src="assets/logos/googleanalytics.svg" alt="Google Analytics"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait reveal">
+        <div class="disc"></div>
+        <div class="frame">
+          <div class="monogram">
+            <div class="initials">S<em>K</em></div>
+            <div class="city">Mumbai · India</div>
+          </div>
+        </div>
+        <div class="chip c1"><b>4+</b><small>Years in paid media</small></div>
+        <div class="chip c2"><b>3.16x</b><small>Best campaign ROAS</small></div>
       </div>
     </div>
   </header>
 
   <!-- Stats -->
-  <section id="results">
+  <section class="dark stats-band" id="results">
     <div class="wrap">
       <div class="stats">
-        <div class="stat"><div class="num">₹1.6 Cr+</div><div class="label">Ad spend managed</div></div>
+        <div class="stat"><div class="num"><em>₹</em>1.6 Cr+</div><div class="label">Ad spend managed</div></div>
         <div class="stat"><div class="num">15+</div><div class="label">Brands handled</div></div>
-        <div class="stat"><div class="num">3.16x</div><div class="label">Best campaign ROAS</div></div>
-        <div class="stat"><div class="num">4+ yrs</div><div class="label">Performance marketing</div></div>
+        <div class="stat"><div class="num">3.16<em>x</em></div><div class="label">Best campaign ROAS</div></div>
+        <div class="stat"><div class="num">4+ <em>yrs</em></div><div class="label">Performance marketing</div></div>
       </div>
     </div>
   </section>
@@ -203,103 +282,134 @@
   <!-- Case studies -->
   <section id="work">
     <div class="wrap">
-      <div class="eyebrow">Case studies</div>
-      <h2>Selected results</h2>
-      <div class="cases">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Case studies</span>
+          <h2>Selected <em>results</em></h2>
+        </div>
+        <p>Six accounts, three numbers each. Spend, outcome and efficiency, straight from the ad platforms.</p>
+      </div>
 
-        <article class="case">
-          <span class="tag">D2C · Meta Ads</span>
-          <h3>New Look</h3>
-          <div class="sub">D2C lingerie brand</div>
-          <ul class="metrics">
-            <li><span class="v">3.16x</span><span class="k">Purchase ROAS</span></li>
-            <li><span class="v">1,081</span><span class="k">Purchases</span></li>
-            <li><span class="v">₹140</span><span class="k">Cost per purchase</span></li>
-          </ul>
+      <div class="cases">
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><span class="wordmark">New Look</span></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
+          </div>
+          <h3>D2C lingerie · Sales</h3>
+          <div class="sub">Meta Ads purchase campaigns</div>
+          <div class="hero-metric"><div class="v">3.16x</div><div class="k">Purchase ROAS</div></div>
+          <div class="pair">
+            <div><div class="v">1,081</div><div class="k">Purchases</div></div>
+            <div><div class="v">₹140</div><div class="k">Cost per purchase</div></div>
+          </div>
           <p class="note">₹1.52L spend · 6.31% CTR</p>
         </article>
 
-        <article class="case">
-          <span class="tag">Lead gen · Meta Ads</span>
-          <h3>Prettislim Health Clinic</h3>
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><span class="wordmark">Prettislim</span></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
+          </div>
+          <h3>Prettislim Health Clinic · Leads</h3>
           <div class="sub">Healthcare lead generation</div>
-          <ul class="metrics">
-            <li><span class="v">₹89L+</span><span class="k">Account spend</span></li>
-            <li><span class="v">10,024</span><span class="k">Leads, top campaign</span></li>
-            <li><span class="v">₹262</span><span class="k">Cost per lead</span></li>
-          </ul>
+          <div class="hero-metric"><div class="v">10,024</div><div class="k">Leads from the top campaign</div></div>
+          <div class="pair">
+            <div><div class="v">₹262</div><div class="k">Cost per lead</div></div>
+            <div><div class="v">₹89L+</div><div class="k">Account spend</div></div>
+          </div>
           <p class="note">₹1.7–2.7L/month ongoing</p>
         </article>
 
-        <article class="case">
-          <span class="tag">Fitness · Meta + Google</span>
-          <h3>Anytime Fitness Prabhadevi</h3>
-          <div class="sub">Gym membership leads</div>
-          <ul class="metrics">
-            <li><span class="v">₹24.9L</span><span class="k">Combined spend</span></li>
-            <li><span class="v">4,793</span><span class="k">Meta results</span></li>
-            <li><span class="v">₹28.85</span><span class="k">Google cost per conversion</span></li>
-          </ul>
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><span class="wordmark">Anytime Fitness</span></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
+          </div>
+          <h3>Prabhadevi · Memberships</h3>
+          <div class="sub">Meta + Google Ads</div>
+          <div class="hero-metric"><div class="v">₹28.85</div><div class="k">Google Ads cost per conversion</div></div>
+          <div class="pair">
+            <div><div class="v">4,793</div><div class="k">Meta results</div></div>
+            <div><div class="v">₹24.9L</div><div class="k">Combined spend</div></div>
+          </div>
+          <p class="note"></p>
         </article>
 
-        <article class="case">
-          <span class="tag">D2C · Meta Ads</span>
-          <h3>Desi Premix</h3>
-          <div class="sub">D2C chai brand</div>
-          <ul class="metrics">
-            <li><span class="v">2,360</span><span class="k">Purchases</span></li>
-            <li><span class="v">₹179</span><span class="k">Cost per purchase</span></li>
-            <li><span class="v">₹4.22L</span><span class="k">Spend</span></li>
-          </ul>
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><span class="wordmark">Desi Premix</span></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
+          </div>
+          <h3>D2C chai · Sales</h3>
+          <div class="sub">Meta Ads purchase campaigns</div>
+          <div class="hero-metric"><div class="v">2,360</div><div class="k">Purchases</div></div>
+          <div class="pair">
+            <div><div class="v">₹179</div><div class="k">Cost per purchase</div></div>
+            <div><div class="v">₹4.22L</div><div class="k">Spend</div></div>
+          </div>
+          <p class="note"></p>
         </article>
 
-        <article class="case">
-          <span class="tag">Events · Meta + Google</span>
-          <h3>Times Network: Braj ki Holi</h3>
-          <div class="sub">Event ticket sales</div>
-          <ul class="metrics">
-            <li><span class="v">2.71x</span><span class="k">ROAS</span></li>
-            <li><span class="v">₹3.82L</span><span class="k">Ticket revenue</span></li>
-            <li><span class="v">108</span><span class="k">Orders</span></li>
-          </ul>
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><span class="wordmark">Times Network</span></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
+          </div>
+          <h3>Braj ki Holi · Ticket sales</h3>
+          <div class="sub">Event campaign, Meta + Google Ads</div>
+          <div class="hero-metric"><div class="v">2.71x</div><div class="k">ROAS</div></div>
+          <div class="pair">
+            <div><div class="v">₹3.82L</div><div class="k">Ticket revenue</div></div>
+            <div><div class="v">108</div><div class="k">Orders</div></div>
+          </div>
           <p class="note">On ₹1.41L spend</p>
         </article>
 
-        <article class="case">
-          <span class="tag">Franchise · WhatsApp ads</span>
-          <h3>Aroma Chai</h3>
-          <div class="sub">Franchise lead generation</div>
-          <ul class="metrics">
-            <li><span class="v">3,400+</span><span class="k">WhatsApp enquiries</span></li>
-            <li><span class="v">₹5.49–15</span><span class="k">Cost per enquiry</span></li>
-            <li><span class="v">5</span><span class="k">Outlets</span></li>
-          </ul>
+        <article class="case reveal">
+          <div class="case-top">
+            <div class="case-logo"><img src="assets/logos/aroma-chai.png" alt="Aroma Chai"></div>
+            <div class="case-ch"><img src="assets/logos/whatsapp.svg" alt="WhatsApp ads" title="Click-to-WhatsApp ads"></div>
+          </div>
+          <h3>Aroma Chai · Franchise leads</h3>
+          <div class="sub">Click-to-WhatsApp ads</div>
+          <div class="hero-metric"><div class="v">3,400+</div><div class="k">WhatsApp enquiries</div></div>
+          <div class="pair">
+            <div><div class="v">₹5.49–15</div><div class="k">Cost per enquiry</div></div>
+            <div><div class="v">5</div><div class="k">Outlets</div></div>
+          </div>
+          <p class="note"></p>
         </article>
-
       </div>
     </div>
   </section>
 
   <!-- Brands -->
-  <section id="brands">
+  <section class="dark" id="brands">
     <div class="wrap">
-      <div class="eyebrow">Brands handled</div>
-      <h2>15+ brands across five industries</h2>
-      <div class="brands">
-        <span>Prettislim Health Clinic</span>
-        <span>Anytime Fitness</span>
-        <span>New Look</span>
-        <span>Desi Premix</span>
-        <span>Aroma Chai</span>
-        <span>The Indian Mudra</span>
-        <span>Times Network Events</span>
-        <span>Euphonic · Sennheiser</span>
-        <span>Aditya Birla Memorial Hospital</span>
-        <span>Steel Procurement Expo</span>
-        <span>House of Rirasa</span>
-        <span>Dewan Consultants</span>
-        <span>Kolorr</span>
-        <span>Shivakam</span>
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Brands handled</span>
+          <h2>Trusted by <em>15+</em> brands</h2>
+        </div>
+        <p>Healthcare, fitness, D2C, F&amp;B and events, across agency and in-house accounts.</p>
+      </div>
+      <div class="logo-wall reveal">
+        <div class="logo-tile"><span class="wm">Prettislim</span><small>Health clinic</small></div>
+        <div class="logo-tile"><span class="wm caps">Anytime Fitness</span><small>Fitness</small></div>
+        <div class="logo-tile"><span class="wm light">NEW LOOK</span><small>D2C lingerie</small></div>
+        <div class="logo-tile"><span class="wm">Desi Premix</span><small>D2C chai</small></div>
+        <div class="logo-tile"><span class="img-wrap"><img src="assets/logos/aroma-chai.png" alt="Aroma Chai"></span><small>F&amp;B franchise</small></div>
+        <div class="logo-tile"><span class="wm">The Indian Mudra</span><small>In-house brand</small></div>
+        <div class="logo-tile"><span class="wm caps">Times Network</span><small>Events</small></div>
+        <div class="logo-tile"><span class="wm light">Euphonic · Sennheiser</span><small>Audio</small></div>
+        <div class="logo-tile"><span class="wm">Aditya Birla Memorial Hospital</span><small>Healthcare</small></div>
+        <div class="logo-tile"><span class="wm caps">Steel Procurement Expo</span><small>Events</small></div>
+        <div class="logo-tile"><span class="wm">House of Rirasa</span></div>
+        <div class="logo-tile"><span class="wm light">Dewan Consultants</span></div>
+        <div class="logo-tile"><span class="wm caps">Kolorr</span></div>
+        <div class="logo-tile"><span class="wm">Shivakam</span></div>
+        <div class="logo-tile more"><span class="wm">15+</span><small>Brands and counting</small></div>
       </div>
     </div>
   </section>
@@ -307,23 +417,31 @@
   <!-- Experience -->
   <section id="experience">
     <div class="wrap">
-      <div class="eyebrow">Experience</div>
-      <h2>Where I've worked</h2>
-      <div class="roles">
-        <div class="role">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Experience</span>
+          <h2>Where I've <em>worked</em></h2>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="job current reveal">
           <div class="when">Present</div>
-          <div>
+          <div class="rail"><span class="dot"></span></div>
+          <div class="body">
             <h3>Brandmaker333</h3>
             <div class="title">Performance Marketing Specialist</div>
             <p>Paid media for agency clients across healthcare, fitness, D2C fashion, F&amp;B and events. Also runs ads for the in-house brands Aroma Chai and The Indian Mudra.</p>
+            <div class="tags"><span>Prettislim</span><span>Anytime Fitness</span><span>New Look</span><span>Desi Premix</span><span>Times Network</span><span>Aroma Chai</span></div>
           </div>
         </div>
-        <div class="role">
+        <div class="job reveal">
           <div class="when">2 years</div>
-          <div>
+          <div class="rail"><span class="dot"></span></div>
+          <div class="body">
             <h3>Mindframe India</h3>
             <div class="title">Performance Marketing</div>
             <p>Campaigns for Aditya Birla Memorial Hospital, House of Rirasa, Dewan Consultants, Kolorr and Shivakam, with monthly budgets up to ₹1.5L+ per client.</p>
+            <div class="tags"><span>Aditya Birla Memorial Hospital</span><span>House of Rirasa</span><span>Dewan Consultants</span><span>Kolorr</span><span>Shivakam</span></div>
           </div>
         </div>
       </div>
@@ -331,13 +449,24 @@
   </section>
 
   <!-- Skills -->
-  <section id="skills">
+  <section id="skills" style="padding-top: 0;">
     <div class="wrap">
-      <div class="eyebrow">Skills</div>
-      <h2>What I work with</h2>
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Skills</span>
+          <h2>The <em>toolkit</em></h2>
+        </div>
+      </div>
       <div class="skills">
-        <div class="skill">
+        <div class="skill reveal">
+          <div class="num">01</div>
           <h3>Paid media</h3>
+          <div class="logos">
+            <span><img src="assets/logos/meta.svg" alt="Meta"></span>
+            <span><img src="assets/logos/googleads.svg" alt="Google Ads"></span>
+            <span><img src="assets/logos/youtube.svg" alt="YouTube"></span>
+            <span><img src="assets/logos/whatsapp.svg" alt="WhatsApp"></span>
+          </div>
           <ul>
             <li>Meta Ads: Sales, Leads, Catalog, Advantage+</li>
             <li>Google Ads: Search, PMax, Demand Gen, YouTube</li>
@@ -345,8 +474,14 @@
             <li>Retargeting &amp; custom audiences</li>
           </ul>
         </div>
-        <div class="skill">
+        <div class="skill reveal">
+          <div class="num">02</div>
           <h3>Measurement</h3>
+          <div class="logos">
+            <span><img src="assets/logos/meta.svg" alt="Meta Pixel"></span>
+            <span><img src="assets/logos/googleanalytics.svg" alt="Google Analytics 4"></span>
+            <span><img src="assets/logos/googletagmanager.svg" alt="Google Tag Manager"></span>
+          </div>
           <ul>
             <li>Meta Pixel + Conversions API</li>
             <li>GA4</li>
@@ -354,8 +489,14 @@
             <li>ROAS / CPL / CPA optimisation</li>
           </ul>
         </div>
-        <div class="skill">
+        <div class="skill reveal">
+          <div class="num">03</div>
           <h3>Strategy</h3>
+          <div class="logos">
+            <span><img src="assets/logos/instagram.svg" alt="Instagram"></span>
+            <span><img src="assets/logos/facebook.svg" alt="Facebook"></span>
+            <span><img src="assets/logos/looker.svg" alt="Looker Studio"></span>
+          </div>
           <ul>
             <li>Full-funnel planning</li>
             <li>Creative testing &amp; UGC ads</li>
@@ -368,15 +509,14 @@
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <div class="eyebrow">Contact</div>
-      <h2>Let's talk about your next campaign</h2>
-      <p>Meta Ads, Google Ads and tracking that ties spend to revenue. Drop me a line.</p>
-      <a class="email" href="mailto:shashankkesarwani04@gmail.com">shashankkesarwani04@gmail.com</a>
+  <section class="dark contact" id="contact">
+    <div class="wrap reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's make your ad spend <em>pay back.</em></h2>
+      <a class="mail" href="mailto:shashankkesarwani04@gmail.com">shashankkesarwani04@gmail.com</a>
       <div class="cta-row">
-        <a class="btn primary" href="mailto:shashankkesarwani04@gmail.com">Email me</a>
-        <a class="btn ghost" href="https://github.com/sonu9633" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn accent" href="mailto:shashankkesarwani04@gmail.com">Start a conversation <span class="arrow">→</span></a>
+        <a class="btn line-light" href="https://github.com/sonu9633" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </section>
@@ -384,8 +524,17 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Shashank Kesarwani · Mumbai, India</div>
+  <div class="wrap">
+    <span>© 2026 Shashank Kesarwani</span>
+    <span>Performance Marketing · Mumbai, India</span>
+  </div>
 </footer>
 
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+</script>
 </body>
 </html>
