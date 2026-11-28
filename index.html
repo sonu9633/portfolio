@@ -9,7 +9,7 @@
 <meta property="og:description" content="₹1.6 Cr+ ad spend managed · 15+ brands · 3.16x best campaign ROAS · 4+ years in performance marketing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sonu9633.github.io/portfolio/">
-<meta property="og:image" content="https://sonu9633.github.io/portfolio/assets/img/portrait-hero.jpg">
+<meta property="og:image" content="https://sonu9633.github.io/portfolio/assets/img/og.jpg">
 <meta name="theme-color" content="#111110">
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,6 +94,14 @@
   .btn.dark-btn::before { background: var(--accent); }
   .arrow { transition: transform .3s var(--ease); }
   .btn:hover .arrow { transform: translateX(4px); }
+
+  .mark .badge { overflow: hidden; }
+  .mark .badge img { width: 100%; height: 100%; object-fit: cover; }
+  .process-fig { position: relative; margin: 0 0 72px; border-radius: 26px; overflow: hidden; aspect-ratio: 21 / 9; background: var(--dark-2); }
+  .process-fig img { width: 100%; height: 118%; object-fit: cover; object-position: 50% 30%; will-change: transform; }
+  .process-fig figcaption { position: absolute; left: 22px; bottom: 20px; background: rgba(15,15,14,.72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 10px 16px; border-radius: 14px; font-family: var(--serif); font-size: 20px; color: #f3efe8; }
+  .contact-avatar { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; margin: 0 auto 26px; border: 2px solid var(--accent-2); box-shadow: 0 0 0 8px rgba(240,164,107,.12); }
+  @media (max-width: 640px) { .process-fig { aspect-ratio: 4 / 3; margin-bottom: 48px; } .process-fig figcaption { font-size: 16px; left: 14px; right: 14px; bottom: 14px; } }
 
   /* Hero */
   .hero { padding: 150px 0 90px; overflow: hidden; }
@@ -372,7 +380,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="#top" class="mark"><span class="badge">S</span>Shashank Kesarwani</a>
+    <a href="#top" class="mark"><span class="badge"><img src="assets/img/avatar.jpg" alt="" width="36" height="36"></span>Shashank Kesarwani</a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#work">Case studies</a></li>
@@ -452,8 +460,8 @@
   <section id="about">
     <div class="wrap about-grid">
       <div class="about-photo reveal">
-        <img src="assets/img/at-work.jpg" alt="Shashank checking campaign results on his phone" data-parallax="0.08" loading="lazy">
-        <div class="tag">Checking the numbers, as usual</div>
+        <img src="assets/img/at-work.jpg" alt="Shashank reviewing campaign analytics on a laptop" data-parallax="0.08" loading="lazy">
+        <div class="tag">Reading the numbers, as usual</div>
       </div>
       <div class="about-copy">
         <span class="eyebrow reveal">About</span>
@@ -597,6 +605,10 @@
         </div>
         <p class="reveal" style="--d:.2s">The same five steps on every account, whatever the monthly budget.</p>
       </div>
+      <figure class="process-fig reveal">
+        <img src="assets/img/process.jpg" alt="Shashank sketching a marketing funnel on a whiteboard" data-parallax="0.06" loading="lazy">
+        <figcaption>Mapping the funnel before a single rupee is spent.</figcaption>
+      </figure>
       <div class="steps">
         <span class="line-fill"></span>
         <div class="step reveal"><div class="n">01</div><h3>Audit</h3><p>Find where the funnel leaks: landing pages, offer, tracking gaps and wasted spend.</p><div class="tools">Clarity · Hotjar · GA4</div></div>
@@ -846,6 +858,7 @@
   <section class="dark contact" id="contact" style="border-top:1px solid var(--dark-line);">
     <div class="glow"></div>
     <div class="wrap">
+      <img class="contact-avatar reveal" src="assets/img/contact-avatar.jpg" alt="Shashank Kesarwani" loading="lazy">
       <span class="eyebrow reveal">Contact</span>
       <h2 class="reveal" style="--d:.1s">Let's make your ad spend <em>pay back.</em></h2>
       <a class="mail reveal" style="--d:.2s" href="mailto:shashankkesarwani04@gmail.com">shashankkesarwani04@gmail.com</a>
