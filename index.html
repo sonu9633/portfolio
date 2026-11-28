@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shashank Kesarwani · Performance Marketing Specialist</title>
+<meta name="description" content="Shashank Kesarwani, Performance Marketing Specialist in Mumbai. ₹1.6 Cr+ ad spend managed across 15+ brands on Meta Ads and Google Ads.">
+<meta property="og:title" content="Shashank Kesarwani · Performance Marketing Specialist">
+<meta property="og:description" content="₹1.6 Cr+ ad spend managed · 15+ brands · 3.16x best campaign ROAS · 4+ years in performance marketing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sonu9633.github.io/portfolio/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafaf7;
+    --surface: #ffffff;
+    --ink: #14161a;
+    --muted: #5b6270;
+    --line: #e6e4dd;
+    --accent: #0f6b4f;
+    --accent-soft: #e5f2ec;
+    --radius: 14px;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  section { padding: 72px 0; border-top: 1px solid var(--line); }
+  .eyebrow {
+    font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 12px;
+  }
+  h2 { font-size: clamp(26px, 3.4vw, 34px); font-weight: 700; letter-spacing: -.02em; margin-bottom: 32px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250,250,247,.88); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  nav .brand { font-weight: 700; text-decoration: none; letter-spacing: -.01em; }
+  nav ul { display: flex; gap: 24px; list-style: none; }
+  nav ul a { text-decoration: none; font-size: 14px; color: var(--muted); font-weight: 500; }
+  nav ul a:hover { color: var(--ink); }
+
+  /* Hero */
+  .hero { padding: 96px 0 72px; border-top: none; }
+  .hero h1 {
+    font-size: clamp(38px, 6.4vw, 68px); font-weight: 800; letter-spacing: -.035em; line-height: 1.04;
+    max-width: 14ch;
+  }
+  .hero p.lede { font-size: clamp(17px, 2vw, 20px); color: var(--muted); max-width: 58ch; margin-top: 24px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .btn {
+    display: inline-block; padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 15px;
+    text-decoration: none; border: 1px solid var(--ink); transition: transform .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn.primary { background: var(--ink); color: #fff; }
+  .btn.ghost { background: transparent; color: var(--ink); }
+
+  /* Stats */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 24px;
+  }
+  .stat .num {
+    font-size: clamp(34px, 4.6vw, 48px); font-weight: 800; letter-spacing: -.03em; line-height: 1;
+    color: var(--accent); font-variant-numeric: tabular-nums;
+  }
+  .stat .label { margin-top: 10px; font-size: 15px; color: var(--muted); font-weight: 500; }
+
+  /* Case studies */
+  .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .case {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; display: flex; flex-direction: column;
+  }
+  .case .tag {
+    align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--accent);
+    background: var(--accent-soft); padding: 4px 10px; border-radius: 999px;
+  }
+  .case h3 { font-size: 19px; font-weight: 700; letter-spacing: -.01em; margin: 14px 0 4px; }
+  .case .sub { font-size: 14px; color: var(--muted); }
+  .metrics { list-style: none; margin-top: 20px; border-top: 1px solid var(--line); }
+  .metrics li {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 12px 0; border-bottom: 1px solid var(--line);
+  }
+  .metrics li:last-child { border-bottom: none; }
+  .metrics .v { font-size: 22px; font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+  .metrics .k { font-size: 13px; color: var(--muted); text-align: right; }
+  .case .note { margin-top: auto; padding-top: 14px; font-size: 13px; color: var(--muted); }
+
+  /* Brands */
+  .brands { display: flex; flex-wrap: wrap; gap: 10px; }
+  .brands span {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 10px 18px; font-size: 15px; font-weight: 500;
+  }
+
+  /* Experience */
+  .roles { display: grid; gap: 20px; }
+  .role {
+    display: grid; grid-template-columns: 240px 1fr; gap: 24px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
+  }
+  .role .when { font-size: 14px; color: var(--muted); font-weight: 500; }
+  .role h3 { font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+  .role .title { font-size: 15px; color: var(--accent); font-weight: 600; margin: 2px 0 10px; }
+  .role p { color: var(--muted); }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .skill {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px;
+  }
+  .skill h3 { font-size: 17px; font-weight: 700; margin-bottom: 14px; }
+  .skill ul { list-style: none; display: grid; gap: 8px; }
+  .skill li { color: var(--muted); font-size: 15px; padding-left: 16px; position: relative; }
+  .skill li::before {
+    content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent);
+  }
+
+  /* Contact */
+  .contact { text-align: center; padding: 96px 0; }
+  .contact h2 { margin-bottom: 14px; }
+  .contact p { color: var(--muted); max-width: 52ch; margin: 0 auto; }
+  .contact .cta-row { justify-content: center; }
+  .contact .email { font-size: clamp(18px, 2.6vw, 24px); font-weight: 700; margin-top: 28px; display: inline-block; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: 13px; color: var(--muted); text-align: center; }
+
+  /* Responsive */
+  @media (max-width: 900px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .cases, .skills { grid-template-columns: 1fr 1fr; }
+    .role { grid-template-columns: 1fr; gap: 6px; }
+  }
+  @media (max-width: 620px) {
+    section { padding: 56px 0; }
+    .hero { padding: 64px 0 56px; }
+    nav ul { display: none; }
+    .cases, .skills { grid-template-columns: 1fr; }
+    .stat { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand">Shashank Kesarwani</a>
+    <ul>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#work">Case studies</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Performance Marketing Specialist · Mumbai, India</div>
+      <h1>Paid media that pays back.</h1>
+      <p class="lede">I'm Shashank Kesarwani. For 4+ years I've run Meta Ads and Google Ads for D2C, healthcare, fitness, F&amp;B and event brands, owning ROAS, cost per lead and cost per purchase. Currently at Brandmaker333.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#work">See case studies</a>
+        <a class="btn ghost" href="mailto:shashankkesarwani04@gmail.com">Email me</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Stats -->
+  <section id="results">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><div class="num">₹1.6 Cr+</div><div class="label">Ad spend managed</div></div>
+        <div class="stat"><div class="num">15+</div><div class="label">Brands handled</div></div>
+        <div class="stat"><div class="num">3.16x</div><div class="label">Best campaign ROAS</div></div>
+        <div class="stat"><div class="num">4+ yrs</div><div class="label">Performance marketing</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case studies -->
+  <section id="work">
+    <div class="wrap">
+      <div class="eyebrow">Case studies</div>
+      <h2>Selected results</h2>
+      <div class="cases">
+
+        <article class="case">
+          <span class="tag">D2C · Meta Ads</span>
+          <h3>New Look</h3>
+          <div class="sub">D2C lingerie brand</div>
+          <ul class="metrics">
+            <li><span class="v">3.16x</span><span class="k">Purchase ROAS</span></li>
+            <li><span class="v">1,081</span><span class="k">Purchases</span></li>
+            <li><span class="v">₹140</span><span class="k">Cost per purchase</span></li>
+          </ul>
+          <p class="note">₹1.52L spend · 6.31% CTR</p>
+        </article>
+
+        <article class="case">
+          <span class="tag">Lead gen · Meta Ads</span>
+          <h3>Prettislim Health Clinic</h3>
+          <div class="sub">Healthcare lead generation</div>
+          <ul class="metrics">
+            <li><span class="v">₹89L+</span><span class="k">Account spend</span></li>
+            <li><span class="v">10,024</span><span class="k">Leads, top campaign</span></li>
+            <li><span class="v">₹262</span><span class="k">Cost per lead</span></li>
+          </ul>
+          <p class="note">₹1.7–2.7L/month ongoing</p>
+        </article>
+
+        <article class="case">
+          <span class="tag">Fitness · Meta + Google</span>
+          <h3>Anytime Fitness Prabhadevi</h3>
+          <div class="sub">Gym membership leads</div>
+          <ul class="metrics">
+            <li><span class="v">₹24.9L</span><span class="k">Combined spend</span></li>
+            <li><span class="v">4,793</span><span class="k">Meta results</span></li>
+            <li><span class="v">₹28.85</span><span class="k">Google cost per conversion</span></li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <span class="tag">D2C · Meta Ads</span>
+          <h3>Desi Premix</h3>
+          <div class="sub">D2C chai brand</div>
+          <ul class="metrics">
+            <li><span class="v">2,360</span><span class="k">Purchases</span></li>
+            <li><span class="v">₹179</span><span class="k">Cost per purchase</span></li>
+            <li><span class="v">₹4.22L</span><span class="k">Spend</span></li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <span class="tag">Events · Meta + Google</span>
+          <h3>Times Network: Braj ki Holi</h3>
+          <div class="sub">Event ticket sales</div>
+          <ul class="metrics">
+            <li><span class="v">2.71x</span><span class="k">ROAS</span></li>
+            <li><span class="v">₹3.82L</span><span class="k">Ticket revenue</span></li>
+            <li><span class="v">108</span><span class="k">Orders</span></li>
+          </ul>
+          <p class="note">On ₹1.41L spend</p>
+        </article>
+
+        <article class="case">
+          <span class="tag">Franchise · WhatsApp ads</span>
+          <h3>Aroma Chai</h3>
+          <div class="sub">Franchise lead generation</div>
+          <ul class="metrics">
+            <li><span class="v">3,400+</span><span class="k">WhatsApp enquiries</span></li>
+            <li><span class="v">₹5.49–15</span><span class="k">Cost per enquiry</span></li>
+            <li><span class="v">5</span><span class="k">Outlets</span></li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands -->
+  <section id="brands">
+    <div class="wrap">
+      <div class="eyebrow">Brands handled</div>
+      <h2>15+ brands across five industries</h2>
+      <div class="brands">
+        <span>Prettislim Health Clinic</span>
+        <span>Anytime Fitness</span>
+        <span>New Look</span>
+        <span>Desi Premix</span>
+        <span>Aroma Chai</span>
+        <span>The Indian Mudra</span>
+        <span>Times Network Events</span>
+        <span>Euphonic · Sennheiser</span>
+        <span>Aditya Birla Memorial Hospital</span>
+        <span>Steel Procurement Expo</span>
+        <span>House of Rirasa</span>
+        <span>Dewan Consultants</span>
+        <span>Kolorr</span>
+        <span>Shivakam</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I've worked</h2>
+      <div class="roles">
+        <div class="role">
+          <div class="when">Present</div>
+          <div>
+            <h3>Brandmaker333</h3>
+            <div class="title">Performance Marketing Specialist</div>
+            <p>Paid media for agency clients across healthcare, fitness, D2C fashion, F&amp;B and events. Also runs ads for the in-house brands Aroma Chai and The Indian Mudra.</p>
+          </div>
+        </div>
+        <div class="role">
+          <div class="when">2 years</div>
+          <div>
+            <h3>Mindframe India</h3>
+            <div class="title">Performance Marketing</div>
+            <p>Campaigns for Aditya Birla Memorial Hospital, House of Rirasa, Dewan Consultants, Kolorr and Shivakam, with monthly budgets up to ₹1.5L+ per client.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="eyebrow">Skills</div>
+      <h2>What I work with</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>Paid media</h3>
+          <ul>
+            <li>Meta Ads: Sales, Leads, Catalog, Advantage+</li>
+            <li>Google Ads: Search, PMax, Demand Gen, YouTube</li>
+            <li>Click-to-WhatsApp campaigns</li>
+            <li>Retargeting &amp; custom audiences</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Measurement</h3>
+          <ul>
+            <li>Meta Pixel + Conversions API</li>
+            <li>GA4</li>
+            <li>Google Tag Manager</li>
+            <li>ROAS / CPL / CPA optimisation</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h3>Strategy</h3>
+          <ul>
+            <li>Full-funnel planning</li>
+            <li>Creative testing &amp; UGC ads</li>
+            <li>Budget forecasting &amp; scaling</li>
+            <li>Client reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's talk about your next campaign</h2>
+      <p>Meta Ads, Google Ads and tracking that ties spend to revenue. Drop me a line.</p>
+      <a class="email" href="mailto:shashankkesarwani04@gmail.com">shashankkesarwani04@gmail.com</a>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:shashankkesarwani04@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://github.com/sonu9633" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Shashank Kesarwani · Mumbai, India</div>
+</footer>
+
+</body>
+</html>
