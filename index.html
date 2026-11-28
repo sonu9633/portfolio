@@ -14,13 +14,13 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --ivory: #f5f1ea; --paper: #fbf9f5; --ink: #121212; --ink-2: #2a2a2a; --muted: #6b665e; --line: #e3ddd2;
     --dark: #0f0f0e; --dark-2: #1a1917; --dark-line: #2b2926; --dim: #a39d93;
     --accent: #d4622a; --accent-2: #f0a46b;
-    --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+    --serif: "Inter Tight", "Inter", system-ui, sans-serif;
     --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --max: 1180px; --ease: cubic-bezier(.2,.7,.1,1);
   }
@@ -312,6 +312,55 @@
   footer a { text-decoration: none; }
   footer a:hover { color: #f3efe8; }
 
+  /* Clean sans typography (v4) */
+  h1, h2 { font-weight: 600; letter-spacing: -.035em; }
+  h2 { font-size: clamp(36px, 4.4vw, 54px); line-height: 1.06; }
+  .hero h1 { font-weight: 600; font-size: clamp(46px, 6.6vw, 86px); line-height: 1.02; letter-spacing: -.04em; }
+  .contact h2 { font-size: clamp(40px, 6vw, 78px); line-height: 1.04; }
+  em { font-style: normal; }
+  .stat .num, .hero-metric .v, .pair .v, .chip b, .win b, .ai-note b { font-weight: 600; letter-spacing: -.035em; }
+  .stat .num { font-size: clamp(40px, 4.6vw, 64px); }
+  .hero-metric .v { font-size: 48px; }
+  .pair .v { font-size: 24px; }
+  .chip b { font-size: 28px; }
+  .win b { font-size: 28px; }
+  .ai-note b { font-size: 38px; }
+  .about-copy .lead { font-weight: 500; letter-spacing: -.025em; font-size: clamp(22px, 2.3vw, 30px); line-height: 1.25; }
+  .job h3 { font-weight: 600; font-size: 28px; letter-spacing: -.025em; }
+  .skill h3 { font-weight: 600; font-size: 24px; letter-spacing: -.02em; }
+  .step h3 { font-weight: 600; font-size: 21px; letter-spacing: -.02em; }
+  .edu-card h3 { font-weight: 600; font-size: 22px; letter-spacing: -.02em; }
+  .step .n { font-size: 15px; font-weight: 600; }
+  .skill .num { font-size: 14px; font-weight: 600; letter-spacing: .08em; }
+  .marquee span { font-weight: 500; letter-spacing: -.01em; font-size: clamp(18px, 2vw, 24px); }
+  .intro .word { font-weight: 600; letter-spacing: -.035em; }
+  .process-fig figcaption { font-weight: 500; font-size: 16px; }
+  .mark .badge { font-weight: 600; }
+  .section-head { align-items: flex-end; }
+  .section-head p { padding-bottom: 6px; }
+
+  /* Case cards: logos and aligned rows */
+  .case-top { height: 56px; }
+  .case-logo { height: 56px; }
+  .case-logo img { max-height: 44px; max-width: 190px; width: auto; height: auto; object-fit: contain; }
+  .case h3 { min-height: 1.5em; }
+  .case .sub { min-height: 1.5em; }
+
+  /* Brand wall: real logos, quiet until hover */
+  .logo-wall { gap: 16px; border: 0; grid-template-columns: repeat(5, 1fr); }
+  .logo-tile { aspect-ratio: auto; height: 168px; display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); padding: 22px 18px 16px; transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s; }
+  .logo-tile::before { display: none; }
+  .logo-tile img { max-height: 62px; max-width: 78%; width: auto; height: auto; object-fit: contain; filter: grayscale(1) contrast(1.05); opacity: .7; transition: filter .4s, opacity .4s, transform .4s var(--ease); }
+  .logo-tile small { font-size: 10.5px; letter-spacing: .1em; line-height: 1.35; height: 2.7em; display: flex; align-items: flex-start; text-align: center; }
+  .logo-tile:hover { color: inherit; transform: translateY(-4px); box-shadow: 0 24px 44px -28px rgba(40,25,10,.35); border-color: #d6cfc2; }
+  .logo-tile:hover img { filter: none; opacity: 1; transform: scale(1.05); }
+  .logo-tile:hover small { color: var(--muted); }
+  .logo-tile.more { background: var(--ink); border-color: var(--ink); color: #f3efe8; grid-template-rows: 1fr auto; }
+  .logo-tile.more .wm { font-family: var(--serif); font-weight: 600; font-size: 46px; letter-spacing: -.04em; line-height: 1; }
+  .logo-tile.more small { color: var(--dim); }
+  @media (max-width: 1020px) { .logo-wall { grid-template-columns: repeat(4, 1fr); } .logo-tile.more { grid-column: span 2; } }
+  @media (max-width: 640px) { .logo-wall { grid-template-columns: repeat(2, 1fr); gap: 12px; } .logo-tile { height: 140px; } .logo-tile.more { grid-column: span 2; } .logo-tile img { max-height: 48px; } }
+
   /* Reveal */
   .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
   .js .reveal.in { opacity: 1; transform: none; }
@@ -498,7 +547,7 @@
       <div class="cases">
         <article class="case reveal tilt" data-group="agency">
           <div class="case-top">
-            <div class="case-logo"><span class="wordmark">New Look</span></div>
+            <div class="case-logo"><img src="assets/logos/brands/new-look.png" alt="New Look"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
           </div>
           <span class="kind">Brandmaker333 client</span>
@@ -514,7 +563,7 @@
 
         <article class="case reveal tilt" data-group="agency" style="--d:.08s">
           <div class="case-top">
-            <div class="case-logo"><span class="wordmark">Prettislim</span></div>
+            <div class="case-logo"><img src="assets/logos/brands/prettislim.png" alt="Prettislim"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
           </div>
           <span class="kind">Brandmaker333 client</span>
@@ -530,7 +579,7 @@
 
         <article class="case reveal tilt" data-group="agency" style="--d:.16s">
           <div class="case-top">
-            <div class="case-logo"><span class="wordmark">Anytime Fitness</span></div>
+            <div class="case-logo"><img src="assets/logos/brands/anytime-fitness.png" alt="Anytime Fitness"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
           </div>
           <span class="kind">Brandmaker333 client</span>
@@ -546,7 +595,7 @@
 
         <article class="case reveal tilt" data-group="agency">
           <div class="case-top">
-            <div class="case-logo"><span class="wordmark">Times Network</span></div>
+            <div class="case-logo"><img src="assets/logos/brands/times-internet.png" alt="Times Internet"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
           </div>
           <span class="kind">Brandmaker333 client</span>
@@ -562,7 +611,7 @@
 
         <article class="case reveal tilt" data-group="indie" style="--d:.08s">
           <div class="case-top">
-            <div class="case-logo"><span class="wordmark">Desi Premix</span></div>
+            <div class="case-logo"><img src="assets/logos/brands/desi-premix.png" alt="Desi Premix"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
           </div>
           <span class="kind indie">Independent project</span>
@@ -578,7 +627,7 @@
 
         <article class="case reveal tilt" data-group="indie" style="--d:.16s">
           <div class="case-top">
-            <div class="case-logo"><img src="assets/logos/aroma-chai.png" alt="Aroma Chai"></div>
+            <div class="case-logo"><img src="assets/logos/brands/aroma-chai.png" alt="Aroma Chai"></div>
             <div class="case-ch"><img src="assets/logos/whatsapp.svg" alt="WhatsApp ads" title="Click-to-WhatsApp ads"></div>
           </div>
           <span class="kind indie">Independent project · 2022–2024</span>
@@ -631,20 +680,20 @@
         <p class="reveal" style="--d:.2s">Healthcare, fitness, D2C, F&amp;B and events, across agency accounts and independent projects.</p>
       </div>
       <div class="logo-wall reveal">
-        <div class="logo-tile"><span class="wm">Prettislim</span><small>Health clinic</small></div>
-        <div class="logo-tile"><span class="wm caps">Anytime Fitness</span><small>Fitness</small></div>
-        <div class="logo-tile"><span class="wm light">NEW LOOK</span><small>D2C lingerie</small></div>
-        <div class="logo-tile"><span class="wm">Desi Premix</span><small>D2C chai</small></div>
-        <div class="logo-tile"><span class="img-wrap"><img src="assets/logos/aroma-chai.png" alt="Aroma Chai"></span><small>F&amp;B franchise</small></div>
-        <div class="logo-tile"><span class="wm">The Indian Mudra</span><small>In-house brand</small></div>
-        <div class="logo-tile"><span class="wm caps">Times Network</span><small>Events</small></div>
-        <div class="logo-tile"><span class="wm light">Euphonic · Sennheiser</span><small>Audio</small></div>
-        <div class="logo-tile"><span class="wm">Aditya Birla Memorial Hospital</span><small>Healthcare</small></div>
-        <div class="logo-tile"><span class="wm caps">Steel Procurement Expo</span><small>Events</small></div>
-        <div class="logo-tile"><span class="wm">House of Rirasa</span></div>
-        <div class="logo-tile"><span class="wm light">Dewan Consultants</span></div>
-        <div class="logo-tile"><span class="wm caps">Kolorr</span></div>
-        <div class="logo-tile"><span class="wm">Shivakam</span></div>
+        <div class="logo-tile" title="Prettislim"><img src="assets/logos/brands/prettislim.png" alt="Prettislim" loading="lazy"><small>Prettislim</small></div>
+        <div class="logo-tile" title="Anytime Fitness"><img src="assets/logos/brands/anytime-fitness.png" alt="Anytime Fitness" loading="lazy"><small>Anytime Fitness</small></div>
+        <div class="logo-tile" title="New Look"><img src="assets/logos/brands/new-look.png" alt="New Look" loading="lazy"><small>New Look</small></div>
+        <div class="logo-tile" title="Desi Premix"><img src="assets/logos/brands/desi-premix.png" alt="Desi Premix" loading="lazy"><small>Desi Premix</small></div>
+        <div class="logo-tile" title="Aroma Chai"><img src="assets/logos/brands/aroma-chai.png" alt="Aroma Chai" loading="lazy"><small>Aroma Chai</small></div>
+        <div class="logo-tile" title="The Indian Mudra"><img src="assets/logos/brands/mudra.png" alt="The Indian Mudra" loading="lazy"><small>The Indian Mudra</small></div>
+        <div class="logo-tile" title="Times Internet"><img src="assets/logos/brands/times-internet.png" alt="Times Internet" loading="lazy"><small>Times Internet</small></div>
+        <div class="logo-tile" title="Euphonic Trading"><img src="assets/logos/brands/euphonic-trading.png" alt="Euphonic Trading" loading="lazy"><small>Euphonic Trading</small></div>
+        <div class="logo-tile" title="Aditya Birla Memorial Hospital"><img src="assets/logos/brands/aditya-birla-memorial-hospital.png" alt="Aditya Birla Memorial Hospital" loading="lazy"><small>Aditya Birla Memorial Hospital</small></div>
+        <div class="logo-tile" title="Steel Procurement Expo"><img src="assets/logos/brands/steel-procurement-expo.png" alt="Steel Procurement Expo" loading="lazy"><small>Steel Procurement Expo</small></div>
+        <div class="logo-tile" title="House of Rirasa"><img src="assets/logos/brands/rirasa.png" alt="House of Rirasa" loading="lazy"><small>House of Rirasa</small></div>
+        <div class="logo-tile" title="Dewan Consultants"><img src="assets/logos/brands/dewan-consultants.png" alt="Dewan Consultants" loading="lazy"><small>Dewan Consultants</small></div>
+        <div class="logo-tile" title="Kolorr"><img src="assets/logos/brands/kolorr.png" alt="Kolorr" loading="lazy"><small>Kolorr</small></div>
+        <div class="logo-tile" title="Shivakam Healthcare"><img src="assets/logos/brands/shivakam-healthcare.png" alt="Shivakam Healthcare" loading="lazy"><small>Shivakam Healthcare</small></div>
         <div class="logo-tile more"><span class="wm">15+</span><small>Brands and counting</small></div>
       </div>
     </div>
