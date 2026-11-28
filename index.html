@@ -361,6 +361,33 @@
   @media (max-width: 1020px) { .logo-wall { grid-template-columns: repeat(4, 1fr); } .logo-tile.more { grid-column: span 2; } }
   @media (max-width: 640px) { .logo-wall { grid-template-columns: repeat(2, 1fr); gap: 12px; } .logo-tile { height: 140px; } .logo-tile.more { grid-column: span 2; } .logo-tile img { max-height: 48px; } }
 
+  /* Featured case + CTA card + tighter spacing (v5) */
+  section { padding: 100px 0; }
+  .hero { padding: 140px 0 64px; }
+  #about { padding-bottom: 72px; }
+  .case.feature { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; margin-bottom: 22px; padding: 34px; }
+  .feature-main { display: flex; flex-direction: column; }
+  .feature-main .note { margin-top: 16px; padding-top: 0; line-height: 1.5; }
+  .feature-side { background: var(--ivory); border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 18px; }
+  .fs-head { font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .fs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .fs-col + .fs-col { border-left: 1px solid var(--line); padding-left: 18px; }
+  .fs-title { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .fs-title img { width: 18px; height: 18px; }
+  .fs-row { display: flex; flex-direction: column; padding: 10px 0; border-top: 1px solid var(--line); }
+  .fs-row b { font-family: var(--serif); font-weight: 600; font-size: 30px; letter-spacing: -.035em; line-height: 1.05; }
+  .fs-row span { font-size: 12.5px; color: var(--muted); }
+  .fs-best { margin-top: auto; display: flex; align-items: center; gap: 14px; background: var(--ink); color: #f3efe8; border-radius: 14px; padding: 14px 18px; }
+  .fs-best b { font-family: var(--serif); font-weight: 600; font-size: 28px; color: var(--accent-2); letter-spacing: -.03em; white-space: nowrap; }
+  .fs-best span { font-size: 13px; color: var(--dim); line-height: 1.35; }
+  .case-cta { text-decoration: none; background: var(--ink); border-color: var(--ink); color: #f3efe8; }
+  .case-cta .kind { margin-top: 0; color: var(--accent-2); }
+  .case-cta h3 { font-family: var(--serif); font-size: 26px; line-height: 1.15; letter-spacing: -.025em; margin-top: 12px; }
+  .case-cta .sub { color: var(--dim); margin: 12px 0 28px; }
+  .case .note { min-height: 1.5em; }
+  @media (max-width: 1020px) { .case.feature { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .fs-title { font-size: 12.5px; white-space: nowrap; } .fs-cols { gap: 14px; } .fs-col + .fs-col { padding-left: 14px; } .case.feature { padding: 24px; } .feature-side { padding: 18px; } .fs-row b { font-size: 24px; } section { padding: 76px 0; } .hero { padding: 104px 0 48px; } }
+
   /* Reveal */
   .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
   .js .reveal.in { opacity: 1; transform: none; }
@@ -471,7 +498,6 @@
             <span title="Google Analytics 4"><img src="assets/logos/googleanalytics.svg" alt="Google Analytics"></span>
           </div>
         </div>
-        <div class="scroll-cue reveal" style="--d:.7s"><span></span>Scroll</div>
       </div>
 
       <div class="portrait">
@@ -479,7 +505,7 @@
         <div class="disc"></div>
         <div class="frame"><img src="assets/img/portrait-hero.jpg" alt="Shashank Kesarwani" data-parallax="0.06" fetchpriority="high"></div>
         <div class="chip c1"><b>4+</b><small>Years in paid media</small></div>
-        <div class="chip c2"><b>3.16x</b><small>Best campaign ROAS</small></div>
+        <div class="chip c2"><b>18K+</b><small>Leads &amp; enquiries generated</small></div>
         <div class="chip c3"><i></i><small>Campaigns live now</small></div>
       </div>
     </div>
@@ -498,9 +524,9 @@
     <div class="wrap">
       <div class="stats">
         <div class="stat reveal"><div class="num"><em>₹</em><span data-count="1.6" data-decimals="1">1.6</span> Cr+</div><div class="label">Ad spend managed</div></div>
-        <div class="stat reveal" style="--d:.1s"><div class="num"><span data-count="15">15</span>+</div><div class="label">Brands handled</div></div>
-        <div class="stat reveal" style="--d:.2s"><div class="num"><span data-count="3.16" data-decimals="2">3.16</span><em>x</em></div><div class="label">Best campaign ROAS</div></div>
-        <div class="stat reveal" style="--d:.3s"><div class="num"><span data-count="4">4</span>+ <em>yrs</em></div><div class="label">Performance marketing</div></div>
+        <div class="stat reveal" style="--d:.1s"><div class="num"><span data-count="18">18</span>K+</div><div class="label">Leads &amp; enquiries generated</div></div>
+        <div class="stat reveal" style="--d:.2s"><div class="num"><span data-count="3500">3,500</span>+</div><div class="label">Purchases &amp; orders driven</div></div>
+        <div class="stat reveal" style="--d:.3s"><div class="num"><span data-count="15">15</span>+</div><div class="label">Brands across 5 industries</div></div>
       </div>
     </div>
   </section>
@@ -529,7 +555,7 @@
   </section>
 
   <!-- Case studies -->
-  <section id="work" style="padding-top:40px;">
+  <section id="work" style="padding-top:24px;">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -544,6 +570,42 @@
         </div>
       </div>
 
+      <article class="case feature reveal tilt" data-group="agency">
+        <div class="feature-main">
+          <div class="case-top">
+            <div class="case-logo"><img src="assets/logos/brands/prettislim.png" alt="Prettislim"></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
+          </div>
+          <span class="kind">Brandmaker333 client · Featured</span>
+          <h3>Prettislim Health Clinic · Leads &amp; calls</h3>
+          <div class="sub">Weight-loss and body-shaping lead generation on Meta and Google Ads</div>
+          <div class="hero-metric"><div class="v">10,024</div><div class="k">Leads from the top Meta campaign</div><div class="meter"><i style="--w:100%"></i></div></div>
+          <div class="pair">
+            <div><div class="v">₹262</div><div class="k">Cost per lead</div></div>
+            <div><div class="v">₹89L+</div><div class="k">Account spend managed</div></div>
+          </div>
+          <p class="note">₹1.7–2.7L/month ongoing · Hyperlocal 85-pincode targeting, offer-led U-Lipo campaigns, Instagram remarketing, Google Search + Performance Max with call tracking</p>
+        </div>
+        <div class="feature-side">
+          <div class="fs-head">Jun – Oct 2026 · both platforms</div>
+          <div class="fs-cols">
+            <div class="fs-col">
+              <div class="fs-title"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"> Meta Ads</div>
+              <div class="fs-row"><b>1,925</b><span>Leads</span></div>
+              <div class="fs-row"><b>3.1M+</b><span>Impressions</span></div>
+              <div class="fs-row"><b>₹8.2L</b><span>Spend</span></div>
+            </div>
+            <div class="fs-col">
+              <div class="fs-title"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"> Google Ads</div>
+              <div class="fs-row"><b>210</b><span>Conversions</span></div>
+              <div class="fs-row"><b>329</b><span>Phone-call leads</span></div>
+              <div class="fs-row"><b>13,570</b><span>Clicks</span></div>
+            </div>
+          </div>
+          <div class="fs-best"><b>₹299</b><span>Best Google cost per conversion (Performance Max, Aug 2026)</span></div>
+        </div>
+      </article>
+
       <div class="cases">
         <article class="case reveal tilt" data-group="agency">
           <div class="case-top">
@@ -553,31 +615,15 @@
           <span class="kind">Brandmaker333 client</span>
           <h3>D2C lingerie · Sales</h3>
           <div class="sub">Meta Ads purchase campaigns</div>
-          <div class="hero-metric"><div class="v">3.16x</div><div class="k">Purchase ROAS</div><div class="meter"><i style="--w:100%"></i></div></div>
+          <div class="hero-metric"><div class="v">1,081</div><div class="k">Purchases</div><div class="meter"><i style="--w:100%"></i></div></div>
           <div class="pair">
-            <div><div class="v">1,081</div><div class="k">Purchases</div></div>
             <div><div class="v">₹140</div><div class="k">Cost per purchase</div></div>
+            <div><div class="v">3.16x</div><div class="k">Purchase ROAS</div></div>
           </div>
           <p class="note">₹1.52L spend · 6.31% CTR</p>
         </article>
 
         <article class="case reveal tilt" data-group="agency" style="--d:.08s">
-          <div class="case-top">
-            <div class="case-logo"><img src="assets/logos/brands/prettislim.png" alt="Prettislim"></div>
-            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
-          </div>
-          <span class="kind">Brandmaker333 client</span>
-          <h3>Prettislim Health Clinic · Leads</h3>
-          <div class="sub">Healthcare lead generation</div>
-          <div class="hero-metric"><div class="v">10,024</div><div class="k">Leads from the top campaign</div><div class="meter"><i style="--w:100%"></i></div></div>
-          <div class="pair">
-            <div><div class="v">₹262</div><div class="k">Cost per lead</div></div>
-            <div><div class="v">₹89L+</div><div class="k">Account spend</div></div>
-          </div>
-          <p class="note">₹1.7–2.7L/month ongoing</p>
-        </article>
-
-        <article class="case reveal tilt" data-group="agency" style="--d:.16s">
           <div class="case-top">
             <div class="case-logo"><img src="assets/logos/brands/anytime-fitness.png" alt="Anytime Fitness"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
@@ -585,15 +631,15 @@
           <span class="kind">Brandmaker333 client</span>
           <h3>Prabhadevi · Memberships</h3>
           <div class="sub">Meta + Google Ads</div>
-          <div class="hero-metric"><div class="v">₹28.85</div><div class="k">Google Ads cost per conversion</div><div class="meter"><i style="--w:100%"></i></div></div>
+          <div class="hero-metric"><div class="v">4,793</div><div class="k">Meta results</div><div class="meter"><i style="--w:100%"></i></div></div>
           <div class="pair">
-            <div><div class="v">4,793</div><div class="k">Meta results</div></div>
+            <div><div class="v">₹28.85</div><div class="k">Google cost per conversion</div></div>
             <div><div class="v">₹24.9L</div><div class="k">Combined spend</div></div>
           </div>
-          <p class="note">&nbsp;</p>
+          <p class="note">Meta and Google run together for one gym</p>
         </article>
 
-        <article class="case reveal tilt" data-group="agency">
+        <article class="case reveal tilt" data-group="agency" style="--d:.16s">
           <div class="case-top">
             <div class="case-logo"><img src="assets/logos/brands/times-internet.png" alt="Times Internet"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"><img src="assets/logos/googleads.svg" alt="Google Ads" title="Google Ads"></div>
@@ -601,45 +647,52 @@
           <span class="kind">Brandmaker333 client</span>
           <h3>Braj ki Holi · Ticket sales</h3>
           <div class="sub">Event campaign, Meta + Google Ads</div>
-          <div class="hero-metric"><div class="v">2.71x</div><div class="k">ROAS</div><div class="meter"><i style="--w:100%"></i></div></div>
+          <div class="hero-metric"><div class="v">₹3.82L</div><div class="k">Ticket revenue</div><div class="meter"><i style="--w:100%"></i></div></div>
           <div class="pair">
-            <div><div class="v">₹3.82L</div><div class="k">Ticket revenue</div></div>
             <div><div class="v">108</div><div class="k">Orders</div></div>
+            <div><div class="v">2.71x</div><div class="k">ROAS</div></div>
           </div>
           <p class="note">On ₹1.41L spend</p>
         </article>
 
-        <article class="case reveal tilt" data-group="indie" style="--d:.08s">
+        <article class="case reveal tilt" data-group="indie">
           <div class="case-top">
             <div class="case-logo"><img src="assets/logos/brands/desi-premix.png" alt="Desi Premix"></div>
             <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
           </div>
           <span class="kind indie">Independent project</span>
-          <h3>D2C chai · Sales</h3>
+          <h3>B2B chai premix brand · Sales</h3>
           <div class="sub">Meta Ads purchase campaigns</div>
           <div class="hero-metric"><div class="v">2,360</div><div class="k">Purchases</div><div class="meter"><i style="--w:100%"></i></div></div>
           <div class="pair">
             <div><div class="v">₹179</div><div class="k">Cost per purchase</div></div>
             <div><div class="v">₹4.22L</div><div class="k">Spend</div></div>
           </div>
-          <p class="note">&nbsp;</p>
+          <p class="note">Brand-building and sales for a B2B premix brand</p>
         </article>
 
-        <article class="case reveal tilt" data-group="indie" style="--d:.16s">
+        <article class="case reveal tilt" data-group="indie" style="--d:.08s">
           <div class="case-top">
             <div class="case-logo"><img src="assets/logos/brands/aroma-chai.png" alt="Aroma Chai"></div>
-            <div class="case-ch"><img src="assets/logos/whatsapp.svg" alt="WhatsApp ads" title="Click-to-WhatsApp ads"></div>
+            <div class="case-ch"><img src="assets/logos/meta.svg" alt="Meta Ads" title="Meta Ads"></div>
           </div>
           <span class="kind indie">Independent project · 2022–2024</span>
           <h3>Aroma Chai · Franchise leads</h3>
-          <div class="sub">Click-to-WhatsApp ads</div>
-          <div class="hero-metric"><div class="v">3,400+</div><div class="k">WhatsApp enquiries</div><div class="meter"><i style="--w:100%"></i></div></div>
+          <div class="sub">Meta lead-generation campaigns</div>
+          <div class="hero-metric"><div class="v">3,400+</div><div class="k">Franchise enquiries</div><div class="meter"><i style="--w:100%"></i></div></div>
           <div class="pair">
-            <div><div class="v">₹5.49–15</div><div class="k">Cost per enquiry</div></div>
-            <div><div class="v">5</div><div class="k">Outlets</div></div>
+            <div><div class="v">₹5.49–15</div><div class="k">Cost per lead</div></div>
+            <div><div class="v">7+</div><div class="k">Outlets open</div></div>
           </div>
-          <p class="note">&nbsp;</p>
+          <p class="note">Lead funnel built for the franchise expansion</p>
         </article>
+
+        <a class="case case-cta reveal" href="#contact" data-group="all" style="--d:.16s">
+          <span class="kind">Your brand next?</span>
+          <h3>Want the full breakdown of any of these accounts?</h3>
+          <p class="sub">Campaign structure, creatives, tracking setup and month-by-month numbers.</p>
+          <span class="btn accent" style="margin-top:auto;align-self:flex-start;">Let's talk <span class="arrow">→</span></span>
+        </a>
       </div>
     </div>
   </section>
@@ -740,8 +793,8 @@
             <h3>Independent projects</h3>
             <div class="title">Freelance Performance Marketer</div>
             <ul>
-              <li><b>Aroma Chai:</b> click-to-WhatsApp franchise funnel that brought in 3,400+ enquiries at ₹5.49–15 each; social presence up 30%.</li>
-              <li><b>Desi Premix:</b> Meta purchase campaigns for a D2C chai brand, 2,360 purchases at ₹179 each.</li>
+              <li><b>Aroma Chai:</b> Meta lead-generation funnel for the franchise expansion: 3,400+ enquiries at ₹5.49–15 each, 7+ outlets open today, social presence up 30%.</li>
+              <li><b>Desi Premix:</b> Meta campaigns for a B2B chai premix brand, 2,360 purchases at ₹179 each.</li>
             </ul>
           </div>
         </div>
@@ -1002,7 +1055,7 @@
     btns.forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
     movePill(b);
     const f = b.dataset.filter;
-    cases.forEach((c) => c.classList.toggle('dim', f !== 'all' && c.dataset.group !== f));
+    cases.forEach((c) => c.classList.toggle('dim', f !== 'all' && c.dataset.group !== 'all' && c.dataset.group !== f));
   }));
   const initPill = () => movePill(filters.querySelector('.on'));
   addEventListener('load', initPill); addEventListener('resize', initPill); document.fonts && document.fonts.ready.then(initPill);
